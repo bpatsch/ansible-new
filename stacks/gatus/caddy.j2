@@ -12,6 +12,14 @@
     }
   }
 
+  @webhook path /webhook/*
+  route @webhook {
+    reverse_proxy http://localhost:9001 {
+      header_up Host {host}
+      header_up X-Real-IP {remote_host}
+    }  
+  }
+
   route {
     authorize with gatus_policy 
     reverse_proxy http://localhost:{{ gatus.port | default(8080) }} {

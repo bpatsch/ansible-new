@@ -19,7 +19,6 @@ gatus_endpoint_groups:
       - online.casablanca.at
       - research.casablanca.at
       - s1.casablanca.at
-      - status.casablanca.at
 
   - name: prod-slow
     interval: 5m
@@ -34,6 +33,7 @@ gatus_endpoint_groups:
       - intern.academy.casablanca.at
       - partner.academy.casablanca.at
       - rookie.academy.casablanca.at
+      - status.casablanca.at
       - www.casablanca.at
 
   - name: infra

@@ -30,3 +30,29 @@ gatus_external_endpoints:
       # results, so there is no repeated failure accumulation across intervals.
       - type: ntfy
       - type: teams-workflows
+  - name: Backup Veeam CHSW
+    group: infra
+    token: "{{ vault_gatus_external_backup_token }}"
+    heartbeat:
+      interval: 48h
+    alerts:
+      # failure-threshold is overridden to 1 in the template for all external endpoints.
+      # External endpoints are event-driven, not polled — only state transitions generate
+      # results, so there is no repeated failure accumulation across intervals.
+      - type: ntfy
+        minimum-reminder-interval: 48h
+      - type: teams-workflows
+        minimum-reminder-interval: 48h
+  - name: Backup Veeam M365
+    group: infra
+    token: "{{ vault_gatus_external_backup_token }}"
+    heartbeat:
+      interval: 48h
+    alerts:
+      # failure-threshold is overridden to 1 in the template for all external endpoints.
+      # External endpoints are event-driven, not polled — only state transitions generate
+      # results, so there is no repeated failure accumulation across intervals.
+      - type: ntfy
+        minimum-reminder-interval: 48h
+      - type: teams-workflows
+        minimum-reminder-interval: 48h

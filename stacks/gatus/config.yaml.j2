@@ -35,6 +35,9 @@ external-endpoints:
       - type: {{ alert.type }}
         failure-threshold: 1
         success-threshold: 1
+{% if alert['minimum-reminder-interval'] is defined %}
+        minimum-reminder-interval: {{ alert['minimum-reminder-interval'] }}
+{% endif %}
 {% endfor %}
 {% endif %}
 {% endfor %}
