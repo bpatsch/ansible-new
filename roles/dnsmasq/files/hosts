@@ -1,6 +1,7 @@
 
 192.168.8.242           pi pi.home pi.bpatsch-it.net homeassistant homeassistant.home homeassistant.bpatsch-it.net dash dash.home dash.bpatsch-it.net files files.home files.bpatsch-it.net oc oc.home oc.bpatsch-it.net monit monit.home monit.bpatsch-it.net
 192.168.8.119           hp hp.home hp.bpatsch-it.net
+192.168.8.221		t-docker01 t-docker01.bpatsch-it.net hermes hermes.home hermes.bpatsch-it.net
 192.168.8.222           p-docker01 p-docker01.bpatsch-it.net paperless paperless.home paperless.bpatsch-it.net search search.home search.bpatsch-it.net search2 search2.home search2.bpatsch-it.net auth-local auth-local.home auth-local.bpatsch-it.net status status.home status.bpatsch-it.net semaphore semaphore.home semaphore.bpatsch-it.net
 192.168.8.230           pve pve.home pve.bpatsch-it.net proxmox proxmox.home proxmox.bpatsch-it.net
 192.168.8.231           filer filer.home filer.bpatsch-it.net
