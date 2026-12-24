@@ -1,5 +1,5 @@
 ---
-#SPDX-License-Identifier: MIT-0
+# SPDX-License-Identifier: MIT-0
 galaxy_info:
   author: Bernhard Patsch
   description: Install and configure the Brother `brscan-skey` tool, enabling the "Scan" button functionality on compatible Brother scanners.

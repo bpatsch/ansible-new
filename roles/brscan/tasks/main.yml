@@ -1,4 +1,4 @@
-#SPDX-License-Identifier: MIT-0
+# SPDX-License-Identifier: MIT-0
 ---
 # tasks/main.yml file for the Brother Scanner and ImageMagick Role
 #
@@ -111,7 +111,7 @@
     - brother_scanner
 
 # DEBUG
-#- name: Display found config files
+# - name: Display found config files
 #  ansible.builtin.debug:
 #    msg: "Found config file: {{ item.path }}"
 #  loop: "{{ config_files_to_modify.files }}"
@@ -135,7 +135,7 @@
   register: brscan_scanner_query_result
   changed_when: false # This command doesn't change anything, so no change reported
 
-#- name: Debug
+# - name: Debug
 #  debug:
 #    var: brscan_scanner_query_result
 #    verbosity: 0

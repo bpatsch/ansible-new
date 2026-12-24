@@ -41,8 +41,8 @@
     mode: "{{ item.mode }}"
   loop:
     - { file: openvpn/server.conf, mode: "0644" }
-    - { file: openvpn/up.sh,       mode: "0755" }
-    - { file: openvpn/down.sh,     mode: "0755" }
+    - { file: openvpn/up.sh, mode: "0755" }
+    - { file: openvpn/down.sh, mode: "0755" }
   notify: Reload OpenVPN service
   tags: [vpn]
 
@@ -59,11 +59,11 @@
     dest: "/etc/openvpn/keys/{{ item.name }}"
     mode: "{{ item.mode }}"
   loop:
-    - { name: server.crt,  mode: "0644" }
-    - { name: server.key,  mode: "0600" }
-    - { name: ca.crt,      mode: "0644" }
-    - { name: dh2048.pem,  mode: "0644" }
-    - { name: ta.key,      mode: "0600" }
+    - { name: server.crt, mode: "0644" }
+    - { name: server.key, mode: "0600" }
+    - { name: ca.crt, mode: "0644" }
+    - { name: dh2048.pem, mode: "0644" }
+    - { name: ta.key, mode: "0600" }
   tags: [vpn]
 
 - name: Enable and start openvpn
