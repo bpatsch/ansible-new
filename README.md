@@ -19,6 +19,18 @@ Manages a small Linux fleet including hosts that run Docker Compose stacks behin
 | Add a new host scaffold | `make scaffold-hosts HOST=neptune` |
 | Lint the repo | `make lint` |
 | Edit a vault file | `make vault-edit FILE=inventories/prod/group_vars/all/vault.yml` |
+| Apply DNS (dnsmasq) to the Pi | `make run HOST=pi` |
+
+## DNS (dnsmasq)
+
+Runs on the `pi` host (`dnsmasq_hosts` group, prod only). Role: `roles/dnsmasq`.
+
+- Static config: `roles/dnsmasq/files/local.conf` (DHCP, upstream DNS, domain)
+- Host records: `roles/dnsmasq/files/hosts` (written to `/etc/hosts` and used by dnsmasq)
+- OISD blocklist: `roles/dnsmasq/tasks/oisd.yml` installs a daily cron job (03:00) that refreshes the list and restarts dnsmasq only if `dnsmasq --test` passes
+- Whitelist and post-apply DNS check: `inventories/prod/group_vars/dnsmasq_hosts/dnsmasq.yml`
+
+Changing DNS records: edit `roles/dnsmasq/files/hosts`, then `make run HOST=pi`.
 
 ## First time on a new host
 

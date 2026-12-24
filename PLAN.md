@@ -28,7 +28,7 @@ ansible/
 ├── inventories/prod/ + test/
 ├── playbooks/
 ├── roles/common/         (migrated + split + tagged)
-├── roles/dnsmasq/        (stub)
+├── roles/dnsmasq/        (implemented: config, OISD blocklist, DNS check)
 ├── roles/docker/         (stub)
 ├── roles/caddy/          (stub)
 ├── roles/compose_stack/  (fully implemented)
@@ -73,7 +73,7 @@ Files to create:
 - `inventories/test/group_vars/test/vars.yml` + `vault.yml`
 - `inventories/test/host_vars/t-docker01/vars.yml` + `bootstrap.yml` + `vault.yml`
 - `playbooks/{site,bootstrap,common,docker_hosts,stacks}.yml` (§3.7, §3.8)
-- `roles/dnsmasq/tasks/main.yml` (stub)
+- `roles/dnsmasq/tasks/main.yml` (implemented)
 - `roles/docker/tasks/main.yml` (stub)
 - `roles/caddy/{tasks/main.yml, handlers/main.yml, templates/Caddyfile.j2}` (stub + §3.4)
 - `roles/compose_stack/{defaults/main.yml, tasks/main.yml, handlers/main.yml}` (§3.3)

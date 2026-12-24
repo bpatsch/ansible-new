@@ -11,4 +11,3 @@ roles:
   - name: dbrennand.autorestic
     version: "2.3.0"
   - name: chriswayg.msmtp-mailer
-

@@ -760,7 +760,7 @@ A coding agent implementing this spec should produce:
 - [ ] `.ansible-lint` config as in section 7
 - [ ] `Makefile` exactly as in section 5
 - [ ] `roles/common/` with all sub-tasks (stub OK), correctly tagged including the `bootstrap` cross-cut on `users`/`ssh`/`firewall`
-- [ ] `roles/docker/`, `roles/caddy/`, `roles/dnsmasq/` (stubs OK)
+- [ ] `roles/docker/`, `roles/caddy/` (stubs OK); `roles/dnsmasq/` is implemented
 - [ ] `roles/compose_stack/` fully implemented as in section 3.3
 - [ ] `stacks/{paperless-ngx,beszel,sist2,gatus}/` each with the three Jinja templates (stub content OK)
 - [ ] `playbooks/{site,bootstrap,common,docker_hosts,stacks}.yml`
